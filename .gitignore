@@ -24,3 +24,6 @@ dataset/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# PyTorch model and training checkpoint files
+*.pth
